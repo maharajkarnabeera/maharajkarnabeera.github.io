@@ -233,7 +233,9 @@ body.has-pointer .cursor-glow { opacity: 1; }
   box-shadow: 0 20px 40px -12px color-mix(in srgb, var(--a1) 70%, transparent);
   transform: translateZ(40px);
 }
-.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.avatar img, .brand-mark img { width: 100%; height: 100%; object-fit: cover; }
+.brand-mark { overflow: hidden; }
+.avatar.has-img, .brand-mark.has-img { background: var(--glass-strong); }
 .hero-card-meta { display: flex; flex-direction: column; gap: 4px; transform: translateZ(25px); }
 .hero-card-meta strong { font-family: var(--font-head); font-size: 1.5rem; letter-spacing: -.02em; }
 .hero-card-meta > span { color: var(--muted); }

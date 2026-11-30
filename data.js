@@ -8,8 +8,15 @@
 window.PORTFOLIO = {
   /* ---------- Basics ---------- */
   name: "Maharaj Karna Beera",
-  initials: "MK",                 // shown in the logo & avatar
-  photo: "",                      // e.g. "assets/me.jpg" — leave "" to show initials
+  initials: "MK",                 // shown in the logo & avatar when there's no image
+
+  /* 📷 To replace "MK" with your picture:
+       1. Upload your image into the "assets" folder (e.g. assets/me.jpg — square works best)
+       2. Put its path below, e.g.  photo: "assets/me.jpg",
+     The name must match exactly, including capital letters and .jpg / .png.
+     If the image is missing or the path is wrong, the site simply shows "MK" again. */
+  photo: "",                      // big profile picture + small logo in the top bar
+  logo: "",                       // optional: a different image for the small top-bar logo only
   roles: [                        // rotates in the hero heading
     "Full-Stack .NET Developer",
     "React & TypeScript Engineer",

@@ -32,14 +32,25 @@
   const roles = D.roles && D.roles.length ? D.roles : ["Developer"];
   document.title = `${name} — ${roles[0]}`;
   ["brandName", "heroName", "cardName", "footName"].forEach((id) => { $("#" + id).textContent = name; });
-  $("#brandMark").textContent = D.initials || name.slice(0, 2).toUpperCase();
-  $("#avatarInitials").textContent = D.initials || name.slice(0, 2).toUpperCase();
+  const initials = D.initials || name.slice(0, 2).toUpperCase();
+  $("#brandMark").textContent = initials;
+  $("#avatarInitials").textContent = initials;
+
+  // Swap the "MK" initials for an image; if the image can't load, the initials stay.
+  const useImage = (el, src) => {
+    if (!src) return;
+    const img = new Image();
+    img.alt = name;
+    img.onload = () => { el.replaceChildren(img); el.classList.add("has-img"); };
+    img.src = src;
+  };
+  useImage($("#avatar"), D.photo);
+  useImage($("#brandMark"), D.logo || D.photo);
   $("#cardRole").textContent = roles[0];
   $("#cardLoc").textContent = D.location || "";
   $("#heroTagline").textContent = D.tagline || "";
   $("#year").textContent = new Date().getFullYear();
   if (!D.available) $("#availBadge").hidden = true;
-  if (D.photo) $("#avatar").innerHTML = `<img src="${esc(D.photo)}" alt="${esc(name)}">`;
   if (D.resume) { const r = $("#resumeBtn"); r.href = D.resume; r.hidden = false; }
 
   const socialsHTML = (D.socials || []).map((s) =>
