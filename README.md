@@ -1,45 +1,31 @@
-# Glass Portfolio
+# Maharaj Karna Beera: Portfolio
 
-A glassmorphism portfolio site. It is plain HTML, CSS and JS: there is no build step, nothing to install and no monthly cost.
+**🌐 Live site: [maharajkarnabeera.github.io](https://maharajkarnabeera.github.io)**
 
-```
-index.html   page structure (rarely needs editing)
-style.css    design: colours, glass, animations
-script.js    behaviour (no need to edit)
-data.js      ✏️ ALL YOUR CONTENT — edit this one
-assets/      put your photo, résumé PDF and project screenshots here
-```
+This is the personal portfolio of **Maharaj Karna Beera**, a full-stack .NET & React developer based in Hyderabad, India.
 
-## Edit your content
+It covers my enterprise work for Rolls-Royce at Bosch Global Software Technologies, my skills across C#, ASP.NET Core, Blazor, React and Azure, and my experience so far.
 
-Open `data.js` and change the text: name, roles, tagline, socials, skills, projects and experience.
+## Highlights
 
-- **Photo:** add `assets/me.jpg`, then set `photo: "assets/me.jpg"`.
-- **Résumé:** add `assets/resume.pdf`, then set `resume: "assets/resume.pdf"`.
-- **Project screenshots:** set `image: "assets/project1.jpg"`. If you leave it as `""`, the site draws a glass cover for you.
-- **Add a project:** copy one `{ ... },` block inside `projects` and edit it.
-- **Accent colours:** in `style.css`, change `--a1`, `--a2` and `--a3` at the top.
+- Glass design with a dark *Obsidian* theme and a light *Silver* theme
+- Animated background, 3D tilt cards and scroll-reveal sections
+- Fully responsive, from phones to wide screens
+- Hand-written in plain HTML, CSS and JavaScript, with no frameworks and no build step
 
-To preview the site on your computer, double-click `index.html`.
+## Connect
 
-## Deploy for free with GitHub Pages (about 5 minutes)
+- 💼 LinkedIn: [maharaj-karna-beera](https://www.linkedin.com/in/maharaj-karna-beera/)
+- ✉️ Email: maharajkarnabeera24@gmail.com
 
-1. Create a free account at https://github.com.
-2. Click **New repository** and name it `<your-username>.github.io`, so your site URL will be `https://<your-username>.github.io`. Make it **Public**.
-3. On the new repository page, click **uploading an existing file**. Drag in all the files (and the `assets` folder), then click **Commit changes**.
-4. Go to **Settings → Pages**. Under *Build and deployment*, set Source to **Deploy from a branch**, Branch to **main**, and folder to **/ (root)**. Click **Save**.
-5. After about a minute, your site is live at `https://<your-username>.github.io`.
+---
 
-### Editing later, from any device
+## © Copyright & usage
 
-On github.com, open your repository, click `data.js`, then click the ✏️ pencil icon. Make your changes and click **Commit changes**. The live site updates within a minute. This works from a phone too.
+**© 2026 Maharaj Karna Beera. All rights reserved.**
 
-### Alternatives (also free)
+This code and design are **not open source**. You're welcome to visit the website and look through this repository. Copying, reusing, modifying or re-hosting any part of it (including as a template) requires my **prior written permission**.
 
-- **Netlify** (https://app.netlify.com/drop): drag the folder onto the page. Linking it to your GitHub repo makes it update every time you commit.
-- **Vercel** or **Cloudflare Pages**: import the GitHub repo. No settings needed, since it's a static site.
-- **Custom domain:** all of the above support adding your own domain for free. You only pay for the domain itself.
+To ask for permission, email **maharajkarnabeera24@gmail.com**.
 
-## Contact form
-
-The form opens the visitor's email app with the message filled in, so it needs no server. If you'd rather receive messages straight to your inbox without that step, sign up at https://formspree.io (free tier) and change the form's submit handler in `script.js` to post to your Formspree endpoint.
+See [LICENSE](LICENSE) for the full terms.

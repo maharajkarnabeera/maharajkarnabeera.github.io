@@ -1,3 +1,4 @@
+/* © 2026 Maharaj Karna Beera. All rights reserved. Unauthorised copying or reuse is prohibited. See LICENSE. */
 /* =========================================================
    Glass Portfolio — behaviour
    You normally don't need to edit this file.

@@ -1,3 +1,4 @@
+/* © 2026 Maharaj Karna Beera. All rights reserved. Unauthorised copying or reuse is prohibited. See LICENSE. */
 /* ============================================================
    ✏️  EDIT THIS FILE TO UPDATE YOUR PORTFOLIO
    Everything on the site (text, links, projects, skills...)
