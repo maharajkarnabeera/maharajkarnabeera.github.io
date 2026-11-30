@@ -65,12 +65,16 @@ window.PORTFOLIO = {
 
   /* ---------- Projects ----------
      client: small label above the title (optional)
-     short: letters shown on the cover (optional — defaults to the title's initials)
+     icon: picture on the cover. Pick one of:
+           calendar, database, users, card, migrate, chat, workflow, shield,
+           chart, cloud, mobile, cart, rocket, code, web
+     logo: optional — your own logo image instead of the icon, e.g. "assets/gcmmt-logo.png"
      image: "" shows a generated glass cover. Use e.g. "assets/project1.jpg" for a screenshot.
      live / code: leave "" to hide that button. */
   projects: [
     {
       title: "Global Product Training Scheduler",
+      icon: "calendar",
       client: "Rolls-Royce · Bosch",
       description: "A single scheduler that plans product training across regions and departments — booking rooms, engines and sessions on one calendar. I designed and built the whole scheduler component, boosting scheduling efficiency by 45% and cutting resource conflicts by 80%.",
       tags: [".NET", "Blazor", "Telerik"],
@@ -78,6 +82,7 @@ window.PORTFOLIO = {
     },
     {
       title: "GCMMT — Customer Master Data",
+      icon: "database",
       client: "Rolls-Royce · Bosch",
       description: "Global Customer Master Data Management system for creating, updating and archiving customer records across Rolls-Royce, with multi-stage approval flows, reminders, email triggers and document & report generation. Worked full-stack across UI, APIs and data.",
       tags: [".NET", "Workflows", "SQL Server"],
@@ -85,6 +90,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Business Card Configurator",
+      icon: "card",
       client: "Rolls-Royce · Bosch",
       description: "On-premise app for ordering business cards across the organisation, with role-based approval flows, IDM-powered user search, automatic card generation and email notifications. I migrated it solo from the Simplifier low-code platform to .NET 9 and Blazor, end to end, reaching UAT in 3 weeks against a 2-month estimate (about 63% faster).",
       tags: [".NET", "Blazor", "Workflows", "Migration"],
@@ -92,7 +98,7 @@ window.PORTFOLIO = {
     },
     {
       title: "Legacy Desktop → .NET 10 Migration",
-      short: ".NET 10",
+      icon: "migrate",
       client: "Rolls-Royce · Bosch · In progress",
       description: "Migrating internal legacy desktop applications from .NET Framework 4.8 to modern .NET 10, improving maintainability, performance and long-term supportability.",
       tags: [".NET", "Migration"],
@@ -100,6 +106,7 @@ window.PORTFOLIO = {
     },
     {
       title: "The Good Social",
+      icon: "chat",
       client: "Asteri Technologies",
       description: "Built 10+ responsive React/TypeScript screens — onboarding, comments and reactions. Smart caching with React Query and Zustand cut redundant API calls by ~60%, and token-refresh handling reduced auth failures by ~80%.",
       tags: ["React", "TypeScript"],

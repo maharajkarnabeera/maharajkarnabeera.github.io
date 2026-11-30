@@ -336,13 +336,16 @@ h2 {
     radial-gradient(circle at 85% 85%, hsl(var(--h) 6% 46% / .85), transparent 60%),
     linear-gradient(135deg, #252A32, #0B0D10);
 }
-.cover-art span {
-  font-family: var(--font-head); font-weight: 800; font-size: 2.4rem; color: #fff; letter-spacing: -.03em;
-  padding: 10px 22px; border-radius: 18px; background: rgba(255,255,255,.12);
+.cover-icon {
+  display: grid; place-items: center; width: 92px; height: 92px; color: #fff;
+  padding: 20px; border-radius: 26px; background: rgba(255,255,255,.12);
+  box-shadow: 0 14px 30px -12px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.35);
   border: 1px solid rgba(255,255,255,.3); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
   transition: transform .6s var(--ease);
 }
-.project:hover .cover-art span { transform: scale(1.08) rotate(-2deg); }
+.cover-icon svg { width: 100%; height: 100%; stroke-width: 1.5; }
+.cover-icon img { width: 100%; height: 100%; object-fit: contain; }
+.project:hover .cover-icon { transform: scale(1.08) rotate(-2deg); }
 .project-body { padding: 22px 24px 26px; display: flex; flex-direction: column; flex: 1; }
 .client { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
 .project h3 { margin: 0 0 8px; font-family: var(--font-head); font-size: 1.3rem; letter-spacing: -.02em; }
