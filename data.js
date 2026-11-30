@@ -19,9 +19,9 @@ window.PORTFOLIO = {
   photo: "",                      // big profile picture + small logo in the top bar
   logo: "",                       // optional: a different image for the small top-bar logo only
   roles: [                        // rotates in the hero heading
-    "Full-Stack .NET Developer",
-    "React & TypeScript Engineer",
-    "Blazor & Azure Specialist"
+    "Full-Stack .NET Developer",    // first one is also shown on the profile card & browser tab
+    "Software Engineer",
+    "Frontend Developer"
   ],
   tagline:
     "I build secure, scalable enterprise web applications with C#, ASP.NET Core, React and Azure — turning complex business workflows into fast, reliable software.",
