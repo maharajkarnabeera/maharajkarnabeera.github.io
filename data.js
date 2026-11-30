@@ -24,7 +24,7 @@ window.PORTFOLIO = {
     "Frontend Developer"
   ],
   tagline:
-    "I build secure, scalable enterprise web applications with C#, ASP.NET Core, React and Azure — turning complex business workflows into fast, reliable software.",
+    "I build secure, scalable enterprise web applications with C#, .NET Core, React and Azure — turning complex business workflows into fast, reliable software.",
   location: "Hyderabad, India",
   email: "maharajkarnabeera24@gmail.com",
   resume: "assets/resume.pdf",    // leave "" to hide the Résumé button
@@ -39,13 +39,13 @@ window.PORTFOLIO = {
   stats: [
     { value: "3+",  label: "Years experience" },
     // { value: "5", label: "Awards & recognitions" },   // ← put your count in "5" and remove the // to show it
-    { value: "63%", label: "Faster migration delivery" }
+    { value: "AZ-900", label: "Microsoft Azure certified" }
   ],
 
   /* ---------- About ---------- */
   about: {
     paragraphs: [
-      "I'm a full-stack developer with 3+ years of experience delivering enterprise web applications using C#, ASP.NET Core, React, TypeScript, SQL Server and Azure.",
+      "I'm a full-stack developer with 3+ years of experience delivering enterprise web applications using C#, .NET Core, React, TypeScript, SQL Server and Azure.",
       "At Bosch Global Software Technologies I build applications for Rolls-Royce — owning features end to end, from UI and REST APIs to data access, approval workflows, document generation and email automation. I'm at home with CQRS, Clean Architecture and Vertical Slice design, and I enjoy taking legacy systems into modern .NET.",
       "I hold a B.Tech in Computer Science (GPA 8.45) and I'm Microsoft Certified: Azure Fundamentals (AZ-900)."
     ],
@@ -59,7 +59,7 @@ window.PORTFOLIO = {
   /* ---------- Skills ---------- */
   skills: [
     { group: "Frontend",           items: ["React", "TypeScript", "JavaScript", "React Query", "Zustand", "Tailwind CSS", "shadcn/ui", "Blazor Server", "Telerik UI"] },
-    { group: "Backend",            items: ["C#", "ASP.NET Core", ".NET 9 / 10", "REST APIs", "FastEndpoints", "Validation", "Structured logging"] },
+    { group: "Backend",            items: ["C#", ".NET Core", ".NET 9 / 10", "REST APIs", "FastEndpoints", "Validation", "Structured logging"] },
     { group: "Data & Architecture", items: ["SQL Server", "Azure SQL", "EF Core", "LINQ", "Cosmos DB", "CQRS", "Clean Architecture", "Vertical Slice"] },
     { group: "Security & Cloud",   items: ["Entra ID (Azure AD)", "OIDC", "RBAC", "Claims-based auth", "Azure App Service", "Azure Logic Apps"] }
   ],
@@ -142,7 +142,7 @@ window.PORTFOLIO = {
       company: "TA Digital",
       period: "Feb 2023 — Apr 2024",
       points: [
-        "Delivered full-stack React and ASP.NET Core features from design through deployment.",
+        "Delivered full-stack React and .NET Core features from design through deployment.",
         "Designed RESTful CRUD APIs with validation, centralised error handling and SQL Server persistence."
       ]
     },

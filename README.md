@@ -4,7 +4,7 @@
 
 This is the personal portfolio of **Maharaj Karna Beera**, a full-stack .NET & React developer based in Hyderabad, India.
 
-It covers my enterprise work for Rolls-Royce at Bosch Global Software Technologies, my skills across C#, ASP.NET Core, Blazor, React and Azure, and my experience so far.
+It covers my enterprise work for Rolls-Royce at Bosch Global Software Technologies, my skills across C#, .NET Core, Blazor, React and Azure, and my experience so far.
 
 ## Highlights
 
