@@ -242,7 +242,7 @@ body.has-pointer .cursor-glow { opacity: 1; }
 .hero-card-meta > span { color: var(--muted); }
 .loc { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; margin-top: 6px; }
 .stats {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px;
+  display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 12px; margin-top: 28px;
   transform: translateZ(20px);
 }
 .stat { padding: 14px 10px; border-radius: 16px; background: var(--glass); border: 1px solid var(--border); text-align: center; }

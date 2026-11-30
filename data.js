@@ -38,7 +38,7 @@ window.PORTFOLIO = {
 
   stats: [
     { value: "3+",  label: "Years experience" },
-    { value: "80%", label: "Fewer scheduling conflicts" },
+    // { value: "5", label: "Awards & recognitions" },   // ← put your count in "5" and remove the // to show it
     { value: "63%", label: "Faster migration delivery" }
   ],
 

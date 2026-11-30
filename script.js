@@ -74,7 +74,10 @@
   $("#heroSocials").innerHTML = socialsHTML;
   $("#contactSocials").innerHTML = socialsHTML;
 
-  $("#stats").innerHTML = (D.stats || []).map((s) => `<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("");
+  const stats = D.stats || [];
+  $("#stats").hidden = !stats.length;
+  $("#stats").style.setProperty("--n", Math.min(stats.length, 3) || 1);   // columns adapt to 1–3 stats
+  $("#stats").innerHTML = stats.map((s) => `<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("");
 
   const about = D.about || {};
   $("#aboutText").innerHTML = (about.paragraphs || []).map((p) => `<p>${esc(p)}</p>`).join("");
